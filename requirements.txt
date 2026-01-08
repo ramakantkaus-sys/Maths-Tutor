@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+chromadb
+openai
+pytesseract
+Pillow
+numpy
+pandas
+sounddevice
+scipy
+whisper
+python-dotenv
+faiss-cpu
+tiktoken

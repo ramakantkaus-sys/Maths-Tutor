@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment Variables
+.env
+
+# Streamlit
+.streamlit/
+*.onnx
+
+# Project Data
+data/chroma_db/
+data/memory.json
+data/temp_*
+data/*.wav
+data/*.mp3
+data/*.jpg
+data/*.png
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
